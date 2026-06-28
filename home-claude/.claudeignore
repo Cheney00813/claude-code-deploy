@@ -1,0 +1,82 @@
+# === Dependencies ===
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+vendor/
+bower_components/
+.pnpm-store/
+
+# === Build & Dist ===
+dist/
+build/
+.next/
+.nuxt/
+output/
+out/
+target/
+*.egg-info/
+*.whl
+
+# === Git ===
+.git/
+.gitmodules
+
+# === Lock Files ===
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+Cargo.lock
+Gemfile.lock
+poetry.lock
+
+# === IDE & Editor ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === Logs & Cache ===
+*.log
+.cache/
+.turbo/
+.eslintcache
+.tsbuildinfo
+
+# === Binary & Media ===
+*.exe
+*.dll
+*.so
+*.dylib
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.mp3
+*.woff
+*.woff2
+*.ttf
+*.eot
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# === Env & Secrets ===
+.env
+.env.*
+!.env.example
+
+# === Test Coverage ===
+coverage/
+.nyc_output/
+htmlcov/
+.coverage
+
+# === OS Files ===
+Desktop.ini

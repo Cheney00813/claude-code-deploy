@@ -1,0 +1,134 @@
+---
+name: other-skills
+description: "Uncategorized Skills (118 skills)"
+metadata:
+  node_type: category
+  type: reference
+---
+
+# Other Skills
+
+> 118 skills not fitting primary categories
+
+[[Skills-Hub|<- Back to Hub]]
+
+## Skills
+
+- `1password`
+- `ab-download-manager`
+- `alz-accelerator`
+- `analyze`
+- `api`
+- `auth-implementation-patterns`
+- `aztfexport`
+- `bmad-orchestrate`
+- `cache-strategy`
+- `carchitect`
+- `cauto`
+- `caveman`
+- `ccontribute`
+- `cdashboard`
+- `cdebug`
+- `cdevadv`
+- `cdocs`
+- `cexplain`
+- `chelp`
+- `clarify`
+- `classify-size`
+- `cloudflare-dns`
+- `cmaintain`
+- `cmetrics`
+- `cmodel`
+- `cmodelupgrade`
+- `concurrency-review`
+- `consulting-design`
+- `cost-optimization`
+- `cprune`
+- `cquick`
+- `credteam`
+- `crelease`
+- `creview`
+- `csetup`
+- `cstatus`
+- `csummary`
+- `cupdate-arch`
+- `cwtf`
+- `debug`
+- `decide-adr`
+- `defectdojo`
+- `defi-protocol-templates`
+- `dependency-track`
+- `dependency-upgrade`
+- `design`
+- `dispatching-parallel-agents`
+- `dotnet-backend-patterns`
+- `ds-mapper`
+- `engineering-best-practices`
+- `env-manager`
+- `error-handling-patterns`
+- `error-translator`
+- `evaluation-methodology`
+- `external-dns`
+- `external-urls`
+- `finishing-a-development-branch`
+- `git`
+- `github-pages`
+- `github-trending-sticky`
+- `glossary`
+- `graphify`
+- `grill-me`
+- `grill-with-docs`
+- `gstack`
+- `hads`
+- `headroom`
+- `holmesgpt`
+- `i18n-helper`
+- `implement`
+- `karpathy-guidelines`
+- `kb-advisor`
+- `logging-patterns`
+- `mama`
+- `managing-infra`
+- `memory-forensics`
+- `memory-safety-patterns`
+- `mkdocs`
+- `multi-reviewer-patterns`
+- `nft-standards`
+- `p10`
+- `p7`
+- `p9`
+- `parallel-feature-development`
+- `perf-profile`
+- `perf-profiler`
+- `performance-smell-detection`
+- `pro`
+- `projection-patterns`
+- `pua`
+- `pua-en`
+- `pua-ja`
+- `pua-loop`
+- `pua-trae`
+- `response-rules`
+- `review`
+- `review-agent-setup`
+- `reviewing-code`
+- `risk-metrics-calculation`
+- `robusta-dev`
+- `sequences`
+- `setup-matt-pocock-skills`
+- `ship`
+- `stride-analysis-patterns`
+- `survey`
+- `tapestry`
+- `template-skill`
+- `time-skill`
+- `tldr`
+- `uv`
+- `validate-idea`
+- `weather-fetcher`
+- `weather-svg-creator`
+- `workflow-orchestration-patterns`
+- `workflow-patterns`
+- `yes`
+- `zabbix-api`
+- `zoom-out`

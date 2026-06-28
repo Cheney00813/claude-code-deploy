@@ -1,0 +1,32 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temp
+*.tmp
+*.bak
+*.log
+
+# Skills with nested git repos (excluded during copy, but just in case)
+home-claude/skills/**/.git/
+
+# Large binary files
+*.exe
+*.dll
+*.so
+*.dylib
+*.zip
+*.tar.gz
+*.pack
+*.idx
+*.pack
+*.icns
+
+# Node
+node_modules/

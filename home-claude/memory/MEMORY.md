@@ -1,0 +1,35 @@
+- [Autonomous Evolution Kernel](autonomous-evolution-kernel.md) — 🤖 底层指令集，全自动工作+无监督进化+静默运行
+- [Rules v3](rules-v3-skill-routed.md) — 规则体系重构：107→5文件，CLAUDE.md 144→52行，Skill按需路由
+- [Skill Audit](skill-audit-2026-06-15.md) — 350技能审计：9个重复集群、3个冲突集群、16个建议删除
+- [Home](Home.md) — Obsidian知识库首页，全局导航中枢
+- [Projects](Projects.md) — 全部项目索引（6个GitHub + 6个本地）
+- [Skills](Skills/Skills-Hub.md) — 458个技能知识图谱，31个分类互联
+- [Dev Environment](Dev-Environment.md) — 开发环境总览（硬件、工具、AI配置）
+- [Dev Tools](Dev-Tools.md) — 开发工具清单（IDE、数据库、虚拟化）
+- [ECC Rules](ECC-Rules.md) — 20套语言规则体系详解
+- [Workflow](Workflow.md) — Claude Code日常工作流（开发→审查→提交）
+- [Import Hub](Import-Hub.md) — PDF/网页/GitHub综合导入中枢
+- [Knowledge Map](Knowledge-Map.md) — Obsidian知识库使用指南
+- [douban-spider](douban-spider.md) — 豆瓣爬虫v2.0，29测试
+- [github-trending-sticky](github-trending-sticky.md) — 桌面便签，CLI+赛博朋克
+- [desk-cleaner](desk-cleaner.md) — 桌面自动整理，30规则
+- [personal-dashboard](personal-dashboard.md) — Streamlit数据仪表盘
+- [policy-watch](policy-watch.md) — 人社厅政策监控
+- [claude-code-config](claude-code-config.md) — Claude Code配置仓库
+- [rag-from-zero](rag-from-zero.md) — RAG教程11章
+- [毕业论文](毕业论文.md) — 基于Python的网络爬虫毕业设计
+- [Claude Code Configuration](claude-code-configuration.md) — CLAUDE.md + .claudeignore created, ECC hooks fully managing 30+ lifecycle hooks
+- [Skills Setup](skills-setup.md) — 353 skills installed from 9 repos, F:\skills canonical backup, sync procedure
+- [oh-my-pi Skills](oh-my-pi-skills.md) — omp extension system: ExtensionAPI, HookAPI, marketplace model, event catalog, discovery paths
+- [Skill Dedup Reminder](skill-dedup-reminder.md) — 安装 skill 前检查是否已存在，重复时提醒用户
+- [Headroom Context Compression](headroom-context-compression.md) — chopratejas/headroom 上下文压缩层，60-95% token节省，Claude Code集成
+- [Learn Claude Code Harness](learn-claude-code-harness.md) — shareAI-lab/learn-claude-code 20课Agent Harness架构，Claude Code内部机制完全解析
+- [MiMo Memory System](Mimo-Memory-System.md) — MiMo Code四层记忆体系（checkpoints/notes/tasks/memory）已部署
+- [Project Storage Policy](Project-Storage-Policy.md) — 所有项目放F盘，11个学习项目已搬至 F:/Projects/learned/
+- [caveman](caveman.md) — 71k stars Claude Code技能，65-75% token压缩，6级强度，30+平台
+- [Trending Projects June 2026](trending-projects-june-2026.md) — 4项目：agent-skills(57k)、system-prompts(140k)、mattpocock/skills(127k)、SkillSpector(3.8k)
+- [agent-skills](agent-skills.md) — addyosmani 24 Skill 生产级工程技能包，三层架构，5种编排模式
+- [superpowers](superpowers.md) — obra 15 Skill 完整开发方法论，SDD两阶段审查，Description Trap
+- [mattpocock-skills](mattpocock-skills.md) — 真实工程师日常技能集，Ubiquitous Language/CONTEXT.md，小而可组合
+- [markitdown](markitdown.md) — 微软文档→Markdown转换器，LLM管道预处理
+- [ECC Rules v2 Integration](ecc-rules-v2-integration.md) — 集成三大项目最佳实践，8文件升级

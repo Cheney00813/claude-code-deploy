@@ -1,0 +1,31 @@
+{
+  "$schema": "https://claude.ai/schemas/keybindings.json",
+  "bindings": {
+    "ctrl+shift+p": "palette.commands",
+    "ctrl+shift+a": "palette.agents",
+    "ctrl+shift+s": "palette.skills",
+    "ctrl+shift+m": "palette.memory",
+    "ctrl+shift+r": "palette.rules",
+    "ctrl+shift+h": "palette.hooks",
+    "ctrl+alt+r": "action.reviewWithCodeReviewer",
+    "ctrl+alt+s": "action.reviewWithSecurityReviewer",
+    "ctrl+alt+t": "action.runTests",
+    "ctrl+alt+p": "action.planMode",
+    "ctrl+alt+l": "action.clearScreen",
+    "ctrl+alt+m": "action.toggleThinking",
+    "ctrl+alt+f": "action.toggleFastMode",
+    "ctrl+alt+i": "action.projectInfo",
+    "ctrl+alt+c": "action.costReport",
+    "ctrl+. c": "action.continueConversation",
+    "ctrl+. s": "action.stopAgent",
+    "ctrl+. h": "action.showHelp",
+    "ctrl+. d": "action.showDashboard",
+    "ctrl+. /": "action.showKeybindings"
+  },
+  "_notes": {
+    "palette.*": "Opens the command palette filtered to the specified section",
+    "action.*": "Triggers the specified action directly",
+    "prefix": "ctrl+. is the chord prefix for less frequent actions",
+    "conflicts": "These bindings avoid VS Code defaults (ctrl+k, ctrl+shift+o, etc.)"
+  }
+}

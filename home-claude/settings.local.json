@@ -1,0 +1,33 @@
+{
+  "_comment": "=== 本地权限覆盖（已清理旧机器路径）===",
+  "_usage": "在新电脑上逐步添加本地权限；此文件提供模板和常用权限结构",
+  "permissions": {
+    "allow": [
+      "Bash(curl:*)",
+      "Bash(gh:*)",
+      "Bash(pip install:*)",
+      "Bash(pip list:*)",
+      "Bash(pip3 list:*)",
+      "Bash(npm install:*)",
+      "Bash(npm list:*)",
+      "Bash(npx:*)",
+      "Bash(cargo --version)",
+      "Bash(rustc --version)",
+      "Bash(docker --version)",
+      "Bash(wsl -l -v)",
+      "Bash(ssh:*)",
+      "Bash(netstat:*)",
+      "Bash(tasklist:*)",
+      "Bash(systeminfo:*)",
+      "WebSearch",
+      "Bash(cp:*)",
+      "Bash(mkdir:*)",
+      "Bash(rm:*)",
+      "Bash(cat:*)",
+      "Bash(powershell:*)",
+      "Read(//f//**)",
+      "Read(//tmp/**)"
+    ]
+  },
+  "_notes": "每条新机器特定路径通过 /permissions 交互式添加"
+}
